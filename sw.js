@@ -1,0 +1,9 @@
+// Mandula's Café offline cache. Bump V with each app version.
+const V='cafe-2.15';
+const FILES=['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-icon.png', './draw/hagi1.svg', './draw/hagi10.svg', './draw/hagi11.svg', './draw/hagi12.svg', './draw/hagi13.svg', './draw/hagi14.svg', './draw/hagi15.svg', './draw/hagi16.svg', './draw/hagi17.svg', './draw/hagi18.svg', './draw/hagi19.svg', './draw/hagi2.svg', './draw/hagi20.svg', './draw/hagi21.svg', './draw/hagi22.svg', './draw/hagi23.svg', './draw/hagi24.svg', './draw/hagi25.svg', './draw/hagi26.svg', './draw/hagi27.svg', './draw/hagi28.svg', './draw/hagi29.svg', './draw/hagi3.svg', './draw/hagi30.svg', './draw/hagi31.svg', './draw/hagi4.svg', './draw/hagi5.svg', './draw/hagi6.svg', './draw/hagi7.svg', './draw/hagi8.svg', './draw/hagi9.svg'];
+self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(V).then(c=>c.addAll(FILES)).catch(()=>{}))});
+self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n!==V).map(n=>caches.delete(n)))).then(()=>self.clients.claim()))});
+self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||new URL(r.url).origin!==location.origin)return;
+  // the page itself: try the network first so updates arrive, fall back to the saved copy offline
+  if(r.mode==='navigate'||r.url.endsWith('.html')||r.url.endsWith('/')||r.url.includes('.webmanifest')||r.url.endsWith('sw.js')){e.respondWith(fetch(r).then(res=>{const c=res.clone();caches.open(V).then(x=>x.put(r,c));return res}).catch(()=>caches.match(r).then(m=>m||caches.match('./index.html'))));return}
+  e.respondWith(caches.match(r).then(m=>m||fetch(r).then(res=>{const c=res.clone();caches.open(V).then(x=>x.put(r,c));return res})))});
