@@ -1,9 +1,0 @@
-// Mandula's Café offline cache. Bump V with each app version.
-const V='cafe-2.17.3';
-const FILES=['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-icon.png', './draw/pussycat1.svg', './draw/pussycat10.svg', './draw/pussycat11.svg', './draw/pussycat12.svg', './draw/pussycat13.svg', './draw/pussycat14.svg', './draw/pussycat15.svg', './draw/pussycat16.svg', './draw/pussycat17.svg', './draw/pussycat18.svg', './draw/pussycat19.svg', './draw/pussycat2.svg', './draw/pussycat20.svg', './draw/pussycat21.svg', './draw/pussycat22.svg', './draw/pussycat23.svg', './draw/pussycat24.svg', './draw/pussycat25.svg', './draw/pussycat26.svg', './draw/pussycat27.svg', './draw/pussycat28.svg', './draw/pussycat29.svg', './draw/pussycat3.svg', './draw/pussycat30.svg', './draw/pussycat31.svg', './draw/pussycat4.svg', './draw/pussycat5.svg', './draw/pussycat6.svg', './draw/pussycat7.svg', './draw/pussycat8.svg', './draw/pussycat9.svg'];
-self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(V).then(c=>c.addAll(FILES)).catch(()=>{}))});
-self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n!==V).map(n=>caches.delete(n)))).then(()=>self.clients.claim()))});
-self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||new URL(r.url).origin!==location.origin)return;
-  // the page itself: try the network first so updates arrive, fall back to the saved copy offline
-  if(r.mode==='navigate'||r.url.endsWith('.html')||r.url.endsWith('/')||r.url.includes('.webmanifest')||r.url.endsWith('sw.js')){e.respondWith(fetch(r).then(res=>{const c=res.clone();caches.open(V).then(x=>x.put(r,c));return res}).catch(()=>caches.match(r).then(m=>m||caches.match('./index.html'))));return}
-  e.respondWith(caches.match(r).then(m=>m||fetch(r).then(res=>{const c=res.clone();caches.open(V).then(x=>x.put(r,c));return res})))});
