@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mandula's Café</title>
-<link rel="manifest" href="manifest.webmanifest?v=2.15">
+<link rel="manifest" href="manifest.webmanifest?v=2.15.1">
 <meta name="theme-color" content="#3b2416">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -449,8 +449,8 @@ header.stk .hpic{width:54px;height:54px}
 <label class="strow" style="margin-top:8px"><span>Cat's name<small>Used everywhere instead of Mandula</small></span><input id="nm-cat" maxlength="20" placeholder="Mandula" autocomplete="off"></label>
 <div class="btns" style="margin-top:10px"><button class="chip" id="nm-save">Save names</button><button class="chip" id="nm-reset">Back to Hooman &amp; Mandula</button></div></div>
 <div class="box st" id="fbbox"><h3>Send feedback</h3><p class="tag" style="margin:0 0 8px">Found a bug or got an idea? Tell us here.</p>
-<form name="feedback" id="fbform" method="POST" data-netlify="true" netlify-honeypot="bot-field">
-<input type="hidden" name="form-name" value="feedback"><input type="hidden" name="subject" value="Mandula's Café feedback"><input type="hidden" name="details" id="fbdet" value="">
+<form name="feedback" id="fbform" method="POST" novalidate>
+<input type="hidden" name="details" id="fbdet" value="">
 <p hidden><label>Leave this empty <input name="bot-field"></label></p>
 <label class="fbl"><span>What's it about?</span><select name="type"><option>💡 An idea</option><option>🐞 Something's not working</option><option>💬 Something else</option></select></label>
 <label class="fbl"><span>Your message</span><textarea name="message" id="fbmsg" rows="4" maxlength="2000" required placeholder="Mandula is listening…"></textarea></label>
@@ -476,7 +476,7 @@ header.stk .hpic{width:54px;height:54px}
 <p id="dres" class="dres" aria-live="polite"></p><button class="chip" id="duse" hidden>Use this as my bean price</button>
 <h4 style="margin:14px 0 6px">Look for offers</h4><div class="dlinks" id="dlinks"></div>
 <p class="tag" style="margin:10px 0 0">Tip: bean-to-cup machines like medium roasts. Very dark, oily beans can clog the grinder.</p></div>
-<p class="note" id="appver" style="text-align:center;margin-top:14px">Mandula's Café · Version 2.15 · 1 Dec 2026</p></section>
+<p class="note" id="appver" style="text-align:center;margin-top:14px">Mandula's Café · Version 2.15.1 · 1 Dec 2026</p></section>
 <button class="polaroid" id="pol" aria-label="Show another Mandula photo"><img id="polimg" alt="Mandula"><p id="polcap"></p><small>Tap for another Mandula</small></button>
 
 <p class="note" id="machnote">Coffee and water amounts are the De'Longhi Eletta Explore factory settings. Milk and To go amounts are estimates, as De'Longhi doesn't publish them. Set your own in Settings. Caffeine and sleep figures are a rough guide.</p><p style="text-align:center;margin:10px 0 0"><a class="chip pdfg" href="drinks-guide.pdf" target="_blank" rel="noopener" download="Cafe-drinks-guide.pdf">📄 Drinks guide (PDF)</a></p>
@@ -1108,7 +1108,7 @@ tour.addEventListener('cancel',e=>{e.preventDefault();closeTour()});
 tour.addEventListener('click',e=>{if(e.target===tour)closeTour()});
 document.getElementById('helpb').onclick=openTour;
 let tourChecked=false;
-const APPV='2.15';
+const APPV='2.15.1';
 const WHATSNEW=[['2.15','1 Dec 2026',['<b>All-time bingo.</b> Switch the bingo card to All time to see every drink you have ever logged.','<b>Download a report</b> with charts (Diary → Download a report), as a picture or a printable PDF page.']],['2.14','30 Nov 2026',['<b>40 recipes</b> now, from Salted Caramel Latte to Golden Milk and kids\' Babyccinos.','<b>Recipe finder.</b> Type what you fancy, like "iced caramel" or "Christmas", and Mandula finds the best matches.']],['2.13','30 Nov 2026',['<b>The banner stays at the top</b> as you scroll . Tap it to jump back to the menu.','<b>Bedtime warning.</b> Mandula gives you a look if a coffee would still be buzzing at bedtime.','<b>Monthly report</b> pops up at the start of each month, ready to share.','<b>Backup reminder</b> once a week, so you never lose your diary.']],['2.12','30 Nov 2026',['<b>Nightly saves.</b> Every night at 11pm the app keeps a dated copy of your diary and settings (last 7 nights). Restore one from Settings → Back up your diary.']],['2.11','29 Nov 2026',['<b>Drinks guide (PDF).</b> Every drink on all five machines, with a glass picture showing what\'s in it. Find it under the menu or in Settings.','The empty part of each glass is now shaded, so it\'s not mistaken for foam.']],['2.10','29 Nov 2026',['<b>Find bean deals.</b> In Settings, check what a bag works out at per cup, and jump to offers at Tesco, Dunnes, SuperValu, Lidl, Aldi and Irish roasters.']],['2.9','29 Nov 2026',['<b>Meet Mandula!</b> The café cat has a new name. Pick your own name and your cat\'s name in Settings → Names.']],['2.8','29 Nov 2026',['<b>Back up your diary.</b> Save everything to a file in Settings, and restore it on a new phone. Worth doing now and again.']],['2.7','29 Nov 2026',['<b>Mandula says hello.</b> A different Mandula greets you in the morning, afternoon and evening (yes, he has PJs).','<b>Mandula dresses up on special days</b>: Valentine\'s, St Patrick\'s Day, Easter, Halloween, Christmas, New Year and Denis Irwin\'s birthday. You can turn it off in Settings.']],['2.6','29 Nov 2026',['<b>Install from the welcome tour.</b> The tour and this pop-up now have an install button, so you can put Mandula on your home screen in one tap.']],['2.5','29 Nov 2026',['<b>Choose your machine.</b> Eletta Explore, Rivelia, PrimaDonna Aromatic, PrimaDonna Soul or Magnifica Plus. The menu, Mandula picks and suggestions show only your machine\'s drinks. Change it in Settings.','<b>9 new drinks</b>, including Long Black, Espresso Lungo, Café au Lait, Galão and Mug To Go.','<b>Install on your phone.</b> Put Mandula on your home screen so it opens like a real app. See Settings.','A <b>version number</b> at the bottom of Settings.']]];
 function maybeWhatsNew(){if(LS.get('seenVer')===APPV)return;const vc=(a,b)=>{a=String(a).split('.').map(Number);b=String(b).split('.').map(Number);for(let i=0;i<3;i++){const d=(a[i]||0)-(b[i]||0);if(d)return d}return 0},sv=LS.get('seenVer')||'2.4',N=WHATSNEW.filter(w=>vc(w[0],sv)>0);LS.set('seenVer',APPV);if(!N.length)return;
   document.getElementById('wnv').textContent=`Version ${APPV} · ${WHATSNEW[0][1]}`;document.getElementById('wnl').innerHTML=N.flatMap(w=>w[2]).map(t=>`<li>${t}</li>`).join('');
@@ -1216,17 +1216,22 @@ document.addEventListener('click',async e=>{const a=e.target.closest('.pdfg');if
     else L.push(['Supermarkets',gq('coffee beans offer '+(m.city||locName()))],['☕ Local roasters',gq('coffee roasters '+(m.city||locName()))]);
     document.getElementById('dlinks').innerHTML=L.map(([t,u])=>`<a class="chip" href="${u}" target="_blank" rel="noopener">${esc(t)}</a>`).join('')}
   const rm=renderMoney;renderMoney=function(){const r=rm.apply(this,arguments);try{links();calc()}catch(e){}return r};setTimeout(()=>{try{links()}catch(e){}},0)})();
-/* ---------- feedback form (Netlify Forms) ---------- */
-(function(){const f=document.getElementById('fbform'),out=document.getElementById('fbout'),btn=document.getElementById('fbsend');
+/* ---------- feedback form (sent by Web3Forms, works on any host) ---------- */
+(function(){const KEY='0a19de84-9da2-464c-92f0-afba9db51512',f=document.getElementById('fbform'),out=document.getElementById('fbout'),btn=document.getElementById('fbsend');
   const inClaude=!!window.claude||window.top!==window||location.protocol==='file:';
-  if(inClaude)out.textContent='Sending works from the app on your Netlify link.';
+  if(inClaude)out.textContent='Sending works from the app on your website link.';
   f.addEventListener('submit',async e=>{e.preventDefault();
-    if(inClaude){out.textContent='Open the app from your Netlify link to send feedback.';return}
+    if(inClaude){out.textContent='Open the app from your website link to send feedback.';return}
     const msg=document.getElementById('fbmsg').value.trim();if(!msg){out.textContent='Write a message first.';return}
-    document.getElementById('fbdet').value=`Version ${APPV} · ${MC().n} · ${navigator.userAgent}`;
+    const fd=new FormData(f);if(fd.get('bot-field'))return;
+    const email=String(fd.get('email')||'').trim();
+    const body={access_key:KEY,subject:`${document.title} feedback: ${fd.get('type')}`,from_name:String(fd.get('name')||'').trim()||'A café visitor',
+      type:fd.get('type'),message:msg,name:String(fd.get('name')||'').trim(),details:`Version ${APPV} · ${MC().n} · ${navigator.userAgent}`,botcheck:false};
+    if(email)body.email=body.replyto=email;
     btn.disabled=true;out.textContent='Sending…';
-    try{const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()});
-      if(!r.ok)throw new Error(r.status);f.reset();out.textContent="Sent! Thanks. Mandula has passed it on (after a nap).";toast('Feedback sent 🐾')}
+    try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(body)});
+      const j=await r.json().catch(()=>({}));if(!r.ok||j.success===false)throw new Error(j.message||r.status);
+      f.reset();out.textContent="Sent! Thanks. Mandula has passed it on (after a nap).";toast('Feedback sent 🐾')}
     catch(err){out.textContent=navigator.onLine?"Couldn't send just now. Try again in a minute.":"You're offline. Try again when you have signal."}
     btn.disabled=false})})();
 /* ---------- backup ---------- */
