@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mandula's Café</title>
-<link rel="manifest" href="manifest.webmanifest?v=2.15.1">
+<link rel="manifest" href="manifest.webmanifest?v=2.17.0">
 <meta name="theme-color" content="#3b2416">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -140,6 +140,14 @@ body{background-color:var(--bg)}
 .rtxt{white-space:pre-wrap;font-size:15px;line-height:1.6}
 .savebtn{margin-top:10px}
 
+.how{margin:10px 0 8px;padding-left:22px;line-height:1.5}.how li{margin:0 0 8px}.how li::marker{font-weight:800;color:var(--crema)}
+.hofm{border-top:1px solid var(--line);padding:8px 0}.hofm>b{font:700 15px Sora,sans-serif}.hofr{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px;margin-top:4px}.hofr small{color:var(--soft)}
+.hmood{display:flex;align-items:center;gap:12px;width:100%;margin:12px 0 0;padding:8px 14px 8px 8px;border-radius:16px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-align:left;font:inherit;cursor:pointer}
+.hmood svg{width:56px;height:56px;flex:none}.hmood b{display:block;font:700 15px Sora,sans-serif}.hmood small{color:var(--soft);font-size:13.5px}
+.hmood[data-m=happy] svg{animation:purr 1.6s ease-in-out infinite}.hmood[data-m=sleep] svg{animation:snooze 4s ease-in-out infinite}.hmood[data-m=zoom] svg{animation:zoomy .35s linear infinite}
+@keyframes purr{50%{transform:scale(1.05) rotate(-3deg)}}@keyframes snooze{50%{transform:translateY(2px) rotate(4deg)}}@keyframes zoomy{25%{transform:translateX(-1.5px)}75%{transform:translateX(1.5px)}}
+@media (prefers-reduced-motion:reduce){.hmood svg{animation:none!important}}
+.gtips{margin:0;padding-left:20px;font-size:14px;line-height:1.45}.gtips li{margin:0 0 6px}.gfix{display:flex;flex-wrap:wrap;gap:6px}.gfix .chip{text-align:left;white-space:normal}
 .mood{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:center;margin-bottom:10px}
 .mood svg{width:96px;height:96px}
 .mood b{font:700 17px Sora,sans-serif;display:block}
@@ -404,6 +412,7 @@ header.stk .hpic{width:54px;height:54px}
 <header id="menu" class="stk"><svg class="logo" viewBox="0 0 64 64" role="img" aria-label="Mandula"><path d="M48 40h3a6 6 0 0 1 0 12h-4" fill="none" stroke="var(--crema)" stroke-width="3.5"/><path d="M12 37h38v5a17 17 0 0 1-17 17h-4a17 17 0 0 1-17-17z" fill="var(--crema)"/><path d="M18.5 24 L18 6.5 L29 15 Z M45.5 24 L46 6.5 L35 15 Z" fill="#7a6250"/><path d="M20.5 10 L20.8 18.5 L25.8 15 Z M43.5 10 L43.2 18.5 L38.2 15 Z" fill="#e8b59a"/><circle cx="32" cy="27" r="13.5" fill="#7a6250"/><path d="M28.5 14.5l1.2 6.5M32 14v7.5M35.5 14.5l-1.2 6.5M19 25.5h4.5M18.8 29h4M45 25.5h-4.5M45.2 29h-4" stroke="#3b2a1f" stroke-width="1.6" stroke-linecap="round"/><path d="M32 20.5 C30 24 27.5 27.5 24 30.5 C21.5 33 20 36 20 38 L44 38 C44 36 42.5 33 40 30.5 C36.5 27.5 34 24 32 20.5 Z" fill="#fbf7f2"/><g class="eo"><ellipse cx="26.6" cy="25.8" rx="2.6" ry="2.9" fill="#b7cf78" stroke="#2a1d14" stroke-width=".9"/><ellipse cx="37.4" cy="25.8" rx="2.6" ry="2.9" fill="#b7cf78" stroke="#2a1d14" stroke-width=".9"/><ellipse cx="26.6" cy="26" rx=".9" ry="2.2" fill="#1a1a1a"/><ellipse cx="37.4" cy="26" rx=".9" ry="2.2" fill="#1a1a1a"/><circle cx="27.3" cy="24.9" r=".5" fill="#fff"/><circle cx="38.1" cy="24.9" r=".5" fill="#fff"/></g><g class="ec"><path d="M23.8 25.6 Q26.6 28.4 29.4 25.6 M34.6 25.6 Q37.4 28.4 40.2 25.6" stroke="#2a1d14" stroke-width="1.1" fill="none" stroke-linecap="round"/></g><path d="M29.8 30.2h4.4l-2.2 2.6z" fill="#f0a9ad"/><circle cx="30.9" cy="31" r=".45" fill="#5a3a2a"/><path d="M32 32.8v1.4M32 34.2c-1 .9-2.2.9-3 .2M32 34.2c1 .9 2.2.9 3 .2" stroke="#b98a86" stroke-width=".7" fill="none" stroke-linecap="round"/><path d="M14 31.5l9 .8M14.5 35l8.5-1.2M50 31.5l-9 .8M49.5 35l-8.5-1.2" stroke="#d9d0c6" stroke-width=".7"/><ellipse cx="24" cy="37.6" rx="5.2" ry="3.1" fill="#fbf7f2" stroke="#e2d6c9" stroke-width=".6"/><ellipse cx="40" cy="37.6" rx="5.2" ry="3.1" fill="#fbf7f2" stroke="#e2d6c9" stroke-width=".6"/></svg><div><h1>Mandula's Café</h1><p class="pun" id="pun" title="Tap for another">@OWNER@'s coffee menu, diary and recipes</p><time class="clk" id="clk"></time><button class="helpb" id="helpb" aria-label="How the app works">?</button></div><button class="hpic" id="hpic" aria-label="Show a drawing of Mandula"><img id="hpimg" alt="Mandula"></button></header>
 <nav class="tabs" aria-label="Sections"><a href="#menu" class="on">Menu</a><a href="#diary">Diary</a><a href="#bingo">Bingo</a><a href="#roulette">Mandula picks</a><a href="#game">Game</a><a href="#supplies">Kitchen</a><a href="#recipes">Recipes</a><a href="#settings">Settings</a></nav><div class="nag" id="nag" hidden></div>
 <div class="bknag" id="bknag" hidden></div>
+<button class="hmood" id="hmood" type="button" aria-live="polite"></button>
 <section class="now"><div class="pick" id="now" aria-live="polite"></div><div class="wx"><label id="wxl">Dublin right now (typical)</label><output id="tv"></output><p id="wxnote"></p><details class="ov"><summary>Different today? Adjust</summary><input type="range" id="tmp" min="-5" max="32" step="1" aria-label="Temperature outside"><button class="chip" id="wet" type="button" aria-pressed="false">Raining</button><button class="chip" id="reset" type="button">Back to typical</button></details></div></section>
 <div class="seg" role="group" aria-label="Temperature">
 <button id="t-hot" aria-pressed="true">Hot</button><button id="t-cold" aria-pressed="false">Cold</button><button id="t-go" aria-pressed="false">To go</button>
@@ -416,7 +425,7 @@ header.stk .hpic{width:54px;height:54px}
 <div class="dia"><div class="mood" id="mood"></div><div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap"><span class="big" id="mg">0 mg</span><span class="tag" id="mgnote"></span></div>
 <div class="meter" id="meter"><i style="width:0"></i></div><div class="cg" id="cg"></div><div class="wat" id="wat"></div><div id="ents"></div>
 <h3 style="font-size:15px;margin-top:16px">Caffeine, last 7 days <small class="wlk">– – 400 mg daily guide</small></h3><div class="week" id="week"></div></div><div class="dia fpat" id="fpat"></div><div class="week-sum" id="wsum"></div></section>
-<section class="sec" id="bingo"><h2 id="bt">Mandula's coffee bingo</h2><p class="tag" id="btag">Every drink you have this month gets ticked. Fill a row of 4 for a line, fill a card for a full house.</p><div class="themes" id="bmode" style="margin:0 0 12px"><button class="chip" data-bm="month">This month</button><button class="chip" data-bm="all">All time</button></div><div id="bcards"></div><h3 id="rt" style="font-size:20px;margin-top:28px">Mandula's report</h3><div id="report"></div><div class="box" id="dlrep" style="margin-top:14px"><h3 style="margin:0 0 6px">📊 Download a report</h3><p class="tag" style="margin:0 0 10px">Charts of what you drank, when, how much caffeine and what you saved. Save it as a picture, or open a page you can print or save as a PDF.</p>
+<section class="sec" id="bingo"><h2 id="bt">Mandula's coffee bingo</h2><p class="tag" id="btag">Every drink you have this month gets ticked. Fill a row of 4 for a line, fill a card for a full house.</p><div class="themes" id="bmode" style="margin:0 0 12px"><button class="chip" data-bm="month">This month</button><button class="chip" data-bm="all">All time</button></div><div id="bcards"></div><div class="box hof" id="hof" style="margin-top:16px"></div><h3 id="rt" style="font-size:20px;margin-top:28px">Mandula's report</h3><div id="report"></div><div class="box" id="dlrep" style="margin-top:14px"><h3 style="margin:0 0 6px">📊 Download a report</h3><p class="tag" style="margin:0 0 10px">Charts of what you drank, when, how much caffeine and what you saved. Save it as a picture, or open a page you can print or save as a PDF.</p>
 <div class="mgrid" style="grid-template-columns:1fr"><div><label for="rper">Period</label><select id="rper"></select></div></div>
 <div class="btns" style="margin-top:10px"><button class="chip" id="rimg">🖼️ Save as picture</button><button class="chip" id="rpdf">🖨️ Printable page / PDF</button></div><p class="tag" id="rmsg" style="margin:8px 0 0"></p></div><h3 style="font-size:20px;margin-top:28px">Paw badges</h3><div class="badges" id="badges"></div></section>
 <section class="sec" id="roulette"><h2>Mandula picks</h2><p class="tag">Can't decide? Choose hot or cold and Mandula will do what cats do best: knock one of your drinks off the shelf.</p>
@@ -432,7 +441,7 @@ header.stk .hpic{width:54px;height:54px}
 <div class="legend"><span><i style="background:#5a3420"></i>Bean +1</span><span><i style="background:#e0b23a"></i>Golden bean +5</span><span><i style="background:#5f9e4a;border-radius:4px"></i>Cucumber, avoid!</span><span id="gbest"></span></div></section>
 <section class="sec" id="supplies"><h2>Mandula's kitchen</h2><p class="tag">Milk, beans and machine care, worked out from your diary.</p>
 <div class="sup"><div class="box" id="milkbox"></div><div class="box" id="beanbox"></div></div>
-<div class="box" style="margin-top:12px"><h3>Machine care</h3><div id="care"></div></div></section>
+<div class="box" id="grindbox" style="margin-top:12px"></div><div class="box" style="margin-top:12px"><h3>Machine care</h3><div id="care"></div></div></section>
 
 <section id="recipes" class="sec"><h2>Mandula's recipe book</h2><div class="spnext" id="spnext"></div><p class="tag">Drinks to make with your machine. Tap one for the full recipe.</p>
 <div class="ask" id="askbox"><label for="aq">Ask for a recipe idea</label>
@@ -463,7 +472,7 @@ header.stk .hpic{width:54px;height:54px}
 <div class="box st"><h3>Sound</h3><div class="themes" id="sndset"><button class="chip" data-snd="on">🔊 On</button><button class="chip" data-snd="off">🔇 Off</button></div><p class="tag" style="margin:8px 0 0">Footsteps, sniffs and mrrps in Mandula picks, a clink when you log a drink, a glug for water, and game sounds. On an iPhone, the silent switch also mutes these.</p></div>
 <div class="box st"><h3>Look</h3><div class="themes" id="themes"><button class="chip" data-theme-pick="auto">Auto (night after 9pm)</button><button class="chip" data-theme-pick="day">Day</button><button class="chip" data-theme-pick="night">Night</button></div></div>
 <div class="box money st"><h3>Prices and savings</h3><p class="tag" style="margin:0">Café prices are typical averages for your area, not any one café. Change them to match where you go.</p>
-<label for="mq">Where you are</label><form id="mform" class="row2" style="margin-top:4px"><input id="mq" list="mlist" autocomplete="off" placeholder="Search any town or city" style="flex:1 1 200px;min-height:44px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:0 10px;font-size:16px"><button class="chip" id="mest">Find prices</button></form><datalist id="mlist"></datalist><p class="tag" id="mwhere" style="margin:6px 0 0"></p>
+<label for="mq">Where you are</label><form id="mform" class="row2" style="margin-top:4px"><input id="mq" list="mlist" autocomplete="off" placeholder="Town, city or county, e.g. Galway" style="flex:1 1 200px;min-height:44px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:0 10px;font-size:16px"><button class="chip" id="mest">Find prices</button></form><datalist id="mlist"></datalist><p class="tag" id="mwhere" style="margin:6px 0 0"></p>
 <div class="mgrid">
 <div><label for="mcur">Currency</label><select id="mcur"><option>EUR</option><option>GBP</option><option>USD</option><option>CAD</option><option>AUD</option><option>CHF</option><option>PLN</option><option>SEK</option><option>NOK</option><option>DKK</option></select></div>
 <div><label for="mcap">Café cappuccino price</label><input id="mcap" type="number" step="0.05" min="0" inputmode="decimal"></div>
@@ -953,7 +962,7 @@ function lateWarn(x,dc){if(dc)return '';const mg=mgOf(x);if(mg<20)return '';cons
   return `😼 <b>Mandula gives you a look.</b> This would leave about ${Math.round(left)} mg of caffeine at bedtime (${pad(Math.floor(bedH()))}:${bedH()%1?'30':'00'}). Decaf, or ${x.m+x.f?'a Hot Milk':'a herbal tea'}?`}
 function open(id){
   const x=DALL.find(d=>d.id===id);if(!x)return;const f=favs.includes(id);
-  document.getElementById('dlb').innerHTML=`${glass(x,'d',true)}${compLine(x,true)}<p class="compnote">${amt(x)?`<b>Your machine's amounts</b> (about ${compOf(x).tot} ml${x.t==='c'?' plus ice':''}).`:`Typical amounts, by volume (about ${compOf(x).tot} ml${x.t==='c'?' plus ice':''}). Your machine may differ.`}</p><button class="chip amtb" id="amtb">✎ ${amt(x)?'Change':'Set'} my machine's amounts</button><span class="pill ${x.t==='c'?'c':''}">${x.t==='c'?(x.go?'Cold, over ice · to go':'Cold, over ice'):x.t==='g'?'Hot · to go, travel mug':'Hot'}</span><h2>${esc(x.n)}</h2><p style="margin:0 0 8px;color:var(--soft)">${esc(x.d)}</p>${x.a?`<h3 style="margin:10px 0 4px">About this drink</h3><p style="margin:0 0 10px;line-height:1.45">${esc(x.a)}</p>`:''}
+  document.getElementById('dlb').innerHTML=`${glass(x,'d',true)}${compLine(x,true)}<p class="compnote">${amt(x)?`<b>Your machine's amounts</b> (about ${compOf(x).tot} ml${x.t==='c'?' plus ice':''}).`:`Typical amounts, by volume (about ${compOf(x).tot} ml${x.t==='c'?' plus ice':''}). Your machine may differ.`}</p><div class="btns" style="margin:6px 0 10px"><button class="chip" id="howb">📋 How to make it</button><button class="chip amtb" id="amtb" style="margin:0">✎ ${amt(x)?'Change':'Set'} my machine's amounts</button></div><span class="pill ${x.t==='c'?'c':''}">${x.t==='c'?(x.go?'Cold, over ice · to go':'Cold, over ice'):x.t==='g'?'Hot · to go, travel mug':'Hot'}</span><h2>${esc(x.n)}</h2><p style="margin:0 0 8px;color:var(--soft)">${esc(x.d)}</p>${x.a?`<h3 style="margin:10px 0 4px">About this drink</h3><p style="margin:0 0 10px;line-height:1.45">${esc(x.a)}</p>`:''}
   <div class="row"><span>Milk needed</span><b>${x.m+x.f?'Yes':'No'}</b></div>
   <div class="row"><span>How much milk</span><b>${amt(x)?(amt(x).m+amt(x).f?`about ${Math.round(amt(x).m+amt(x).f/2)} ml (yours)`:'None'):esc(x.ml)}</b></div>
   <div class="row"><span>Caffeine</span><b>${K[x.k]}${mgOf(x)?` · about ${mgOf(x)} mg`:''}</b></div>
@@ -966,10 +975,50 @@ function open(id){
   ${lateWarn(x)?`<p class="latewarn">${lateWarn(x)}</p>`:''}<div class="btns"><button id="had" class="p">✓ I had this</button><button id="fv">${f?'★ Favourite':'☆ Favourite'}</button><button id="cl">Close</button></div>`;
   document.getElementById('had').onclick=()=>{logDrink(id);dlg.close()};
   document.getElementById('amtb').onclick=()=>editAmt(id);
+  document.getElementById('howb').onclick=()=>howTo(id);
   document.getElementById('cl').onclick=()=>dlg.close();
   document.getElementById('fv').onclick=()=>{favs=f?favs.filter(v=>v!==id):[...favs,id];saveF();render();open(id)};
   if(!dlg.open)dlg.showModal();
 }
+
+/* ---------- how to make it on your machine ---------- */
+function cupFor(x,tot){const n=x.n;
+  if(x.go)return 'your travel mug (with the lid off)';
+  if(x.t==='c')return tot>260?'a tall glass, about 400 ml':'a tumbler, about 300 ml';
+  if(/Latte Macchiato/.test(n))return 'a tall latte glass, about 300 ml';
+  if(n==='Coffee Pot')return 'the coffee pot or a large jug';
+  if(tot<=60)return 'a small espresso cup';if(tot<=110)return 'a small cup or glass, about 120 ml';
+  if(tot<=190)return 'a cup, about 200 ml';if(tot<=260)return 'a mug or large cup, about 300 ml';return 'a big mug, 350 ml or more'}
+function howTo(id){
+  const x=DALL.find(d=>d.id===id);if(!x)return;const M=MC(),el=M.all,A=amt(x)||defAmt(x),c=compOf(x);
+  const milk=A.m+A.f>0||/Milk|Chocolate|Mocha/.test(x.n),coldFoam=x.t==='c'&&milk,choc=/Chocolate|Mocha/.test(x.n),tea=x.n==='Tea',water=x.n==='Hot Water';
+  const nm=x.t==='c'&&!x.n.startsWith('Cold')?'Iced '+x.n:x.n;
+  const carafe=coldFoam?(el?'the <b>LatteCrema Cool</b> carafe (the one for cold milk)':'the milk carafe (if your machine has a cold-milk carafe, use that one)'):(el?'the <b>LatteCrema Hot</b> carafe':'the milk carafe');
+  const S1=[];
+  S1.push(`Check the water tank is filled${tea||water?'':' and there are beans in the bean container'}.`);
+  if(milk)S1.push(`Fill ${carafe} with cold milk from the fridge, up to the MAX line, and click it onto the machine.`);
+  if(choc)S1.push('If your machine asks for it, add the chocolate powder or syrup to the cup first.');
+  S1.push(`Use ${cupFor(x,c.tot)}.${x.t==='c'?' Fill it with ice first.':''}`);
+  S1.push(`Slide the spout down until it's just above the ${x.go?'mug':'cup'}${x.go?' (or move the drip tray out of the way for a tall mug)':''}.`);
+  if(tea)S1.push('Put a tea bag in the cup.');
+  const tab=x.go?'<b>To Go</b>':x.t==='c'?'<b>Cold</b> drinks':'<b>Hot</b> drinks';
+  S1.push(`On the screen, go to ${tab} and tap <b>${esc(x.n.replace(/ To Go$/,''))}</b>.`);
+  if(/Cold Brew/.test(x.n))S1.push('Cold Brew brews slowly at room temperature, so it takes a few minutes. Leave it running.');
+  if(tea)S1.push('Let it brew for 3 to 4 minutes, then take the tea bag out.');
+  if(A.c||A.m||A.f||A.w){const bits=[];if(A.c)bits.push(`coffee ${A.c} ml`);if(A.m)bits.push(`milk ${A.m} ml`);if(A.f)bits.push(`foam ${A.f} ml`);if(A.w)bits.push(`${tea?'water':'hot water'} ${A.w} ml`);
+    S1.push(`${amt(x)?'Your saved amounts':'It should come out at about'}: ${bits.join(', ')}. You can change these on the machine before it starts.`)}
+  if(A.c&&!tea&&!water){const gl=grindLine();S1.push(gl?`${gl}. If the coffee runs too fast or too slow, see Kitchen → Grind settings.`:'If the coffee runs too fast or too slow, change the grind. Kitchen → Grind settings shows how.')}
+  if(milk)S1.push(`When it's done, run the milk <b>Clean</b> when the machine asks${el?' (turn the carafe dial to CLEAN)':''}, then put the carafe back in the fridge.`);
+  const mg=mgOf(x);
+  document.getElementById('dlb').innerHTML=`<span class="pill ${x.t==='c'?'c':''}">${esc(M.n)}</span><h2>How to make ${/^[AEIOU]/.test(nm)?'an':'a'} ${esc(nm)}</h2>${glass(x,'h',true)}
+  <ol class="how">${S1.map(t=>`<li>${t}</li>`).join('')}</ol>
+  ${mg?`<p class="compnote">About ${mg} mg of caffeine.${new Date().getHours()>=15&&mg>=60?' It is after 3pm, so a decaf might be kinder to your sleep.':''}</p>`:''}
+  <p class="compnote">Button names can differ slightly between machine models and software versions. If your screen looks different, follow what it shows.</p>
+  <div class="btns"><button id="hhad" class="p">✓ I had this</button><button id="hbk">Back</button><button id="hcl">Close</button></div>`;
+  document.getElementById('hhad').onclick=()=>{logDrink(id);dlg.close()};
+  document.getElementById('hbk').onclick=()=>open(id);
+  document.getElementById('hcl').onclick=()=>dlg.close();
+  if(!dlg.open)dlg.showModal();document.getElementById('dlb').scrollTop=0}
 function editAmt(id){
   const x=DALL.find(d=>d.id===id),A=amt(x)||defAmt(x),d=defAmt(x);
   const fld=(k,l,hint)=>`<label class="af"><span>${l}<small>${hint}</small></span><input type="number" inputmode="numeric" min="0" max="500" step="5" id="a_${k}" value="${A[k]||0}"> <em>ml</em></label>`;
@@ -1108,8 +1157,8 @@ tour.addEventListener('cancel',e=>{e.preventDefault();closeTour()});
 tour.addEventListener('click',e=>{if(e.target===tour)closeTour()});
 document.getElementById('helpb').onclick=openTour;
 let tourChecked=false;
-const APPV='2.15.1';
-const WHATSNEW=[['2.15','1 Dec 2026',['<b>All-time bingo.</b> Switch the bingo card to All time to see every drink you have ever logged.','<b>Download a report</b> with charts (Diary → Download a report), as a picture or a printable PDF page.']],['2.14','30 Nov 2026',['<b>40 recipes</b> now, from Salted Caramel Latte to Golden Milk and kids\' Babyccinos.','<b>Recipe finder.</b> Type what you fancy, like "iced caramel" or "Christmas", and Mandula finds the best matches.']],['2.13','30 Nov 2026',['<b>The banner stays at the top</b> as you scroll . Tap it to jump back to the menu.','<b>Bedtime warning.</b> Mandula gives you a look if a coffee would still be buzzing at bedtime.','<b>Monthly report</b> pops up at the start of each month, ready to share.','<b>Backup reminder</b> once a week, so you never lose your diary.']],['2.12','30 Nov 2026',['<b>Nightly saves.</b> Every night at 11pm the app keeps a dated copy of your diary and settings (last 7 nights). Restore one from Settings → Back up your diary.']],['2.11','29 Nov 2026',['<b>Drinks guide (PDF).</b> Every drink on all five machines, with a glass picture showing what\'s in it. Find it under the menu or in Settings.','The empty part of each glass is now shaded, so it\'s not mistaken for foam.']],['2.10','29 Nov 2026',['<b>Find bean deals.</b> In Settings, check what a bag works out at per cup, and jump to offers at Tesco, Dunnes, SuperValu, Lidl, Aldi and Irish roasters.']],['2.9','29 Nov 2026',['<b>Meet Mandula!</b> The café cat has a new name. Pick your own name and your cat\'s name in Settings → Names.']],['2.8','29 Nov 2026',['<b>Back up your diary.</b> Save everything to a file in Settings, and restore it on a new phone. Worth doing now and again.']],['2.7','29 Nov 2026',['<b>Mandula says hello.</b> A different Mandula greets you in the morning, afternoon and evening (yes, he has PJs).','<b>Mandula dresses up on special days</b>: Valentine\'s, St Patrick\'s Day, Easter, Halloween, Christmas, New Year and Denis Irwin\'s birthday. You can turn it off in Settings.']],['2.6','29 Nov 2026',['<b>Install from the welcome tour.</b> The tour and this pop-up now have an install button, so you can put Mandula on your home screen in one tap.']],['2.5','29 Nov 2026',['<b>Choose your machine.</b> Eletta Explore, Rivelia, PrimaDonna Aromatic, PrimaDonna Soul or Magnifica Plus. The menu, Mandula picks and suggestions show only your machine\'s drinks. Change it in Settings.','<b>9 new drinks</b>, including Long Black, Espresso Lungo, Café au Lait, Galão and Mug To Go.','<b>Install on your phone.</b> Put Mandula on your home screen so it opens like a real app. See Settings.','A <b>version number</b> at the bottom of Settings.']]];
+const APPV='2.17.0';
+const WHATSNEW=[['2.17','1 Dec 2026',['<b>Grind settings</b> in Kitchen: how to use the dial, what to do if coffee runs too fast or slow, tips for new beans, and a place to save your dial position.']],['2.16','1 Dec 2026',['<b>How to make it.</b> Open any drink and tap <i>How to make it on your machine</i> for step-by-step instructions.','<b>Café prices built in</b> for over 70 towns and counties across Ireland, the UK and Europe, so Find prices works in any browser.','<b>Bingo hall of fame</b> under the bingo cards, with every line and full house you have ever got.','<b>Mandula\'s mood</b> on the menu page. He is sleepy until your first coffee and purrs after a few.']],['2.15','1 Dec 2026',['<b>All-time bingo.</b> Switch the bingo card to All time to see every drink you have ever logged.','<b>Download a report</b> with charts (Diary → Download a report), as a picture or a printable PDF page.']],['2.14','30 Nov 2026',['<b>40 recipes</b> now, from Salted Caramel Latte to Golden Milk and kids\' Babyccinos.','<b>Recipe finder.</b> Type what you fancy, like "iced caramel" or "Christmas", and Mandula finds the best matches.']],['2.13','30 Nov 2026',['<b>The banner stays at the top</b> as you scroll . Tap it to jump back to the menu.','<b>Bedtime warning.</b> Mandula gives you a look if a coffee would still be buzzing at bedtime.','<b>Monthly report</b> pops up at the start of each month, ready to share.','<b>Backup reminder</b> once a week, so you never lose your diary.']],['2.12','30 Nov 2026',['<b>Nightly saves.</b> Every night at 11pm the app keeps a dated copy of your diary and settings (last 7 nights). Restore one from Settings → Back up your diary.']],['2.11','29 Nov 2026',['<b>Drinks guide (PDF).</b> Every drink on all five machines, with a glass picture showing what\'s in it. Find it under the menu or in Settings.','The empty part of each glass is now shaded, so it\'s not mistaken for foam.']],['2.10','29 Nov 2026',['<b>Find bean deals.</b> In Settings, check what a bag works out at per cup, and jump to offers at Tesco, Dunnes, SuperValu, Lidl, Aldi and Irish roasters.']],['2.9','29 Nov 2026',['<b>Meet Mandula!</b> The café cat has a new name. Pick your own name and your cat\'s name in Settings → Names.']],['2.8','29 Nov 2026',['<b>Back up your diary.</b> Save everything to a file in Settings, and restore it on a new phone. Worth doing now and again.']],['2.7','29 Nov 2026',['<b>Mandula says hello.</b> A different Mandula greets you in the morning, afternoon and evening (yes, he has PJs).','<b>Mandula dresses up on special days</b>: Valentine\'s, St Patrick\'s Day, Easter, Halloween, Christmas, New Year and Denis Irwin\'s birthday. You can turn it off in Settings.']],['2.6','29 Nov 2026',['<b>Install from the welcome tour.</b> The tour and this pop-up now have an install button, so you can put Mandula on your home screen in one tap.']],['2.5','29 Nov 2026',['<b>Choose your machine.</b> Eletta Explore, Rivelia, PrimaDonna Aromatic, PrimaDonna Soul or Magnifica Plus. The menu, Mandula picks and suggestions show only your machine\'s drinks. Change it in Settings.','<b>9 new drinks</b>, including Long Black, Espresso Lungo, Café au Lait, Galão and Mug To Go.','<b>Install on your phone.</b> Put Mandula on your home screen so it opens like a real app. See Settings.','A <b>version number</b> at the bottom of Settings.']]];
 function maybeWhatsNew(){if(LS.get('seenVer')===APPV)return;const vc=(a,b)=>{a=String(a).split('.').map(Number);b=String(b).split('.').map(Number);for(let i=0;i<3;i++){const d=(a[i]||0)-(b[i]||0);if(d)return d}return 0},sv=LS.get('seenVer')||'2.4',N=WHATSNEW.filter(w=>vc(w[0],sv)>0);LS.set('seenVer',APPV);if(!N.length)return;
   document.getElementById('wnv').textContent=`Version ${APPV} · ${WHATSNEW[0][1]}`;document.getElementById('wnl').innerHTML=N.flatMap(w=>w[2]).map(t=>`<li>${t}</li>`).join('');
   const go=()=>{if(splashUp)return setTimeout(go,300);if(!document.querySelector('dialog[open]'))document.getElementById('wn').showModal()};setTimeout(go,800)}
@@ -1357,11 +1406,26 @@ function renderDiary(){
   const mx=Math.max(450,...days.map(d=>d.mg));
   document.getElementById('week').innerHTML=`<span class="wl" style="bottom:${(18+400/mx*100).toFixed(0)}px"></span>`+days.map(d=>`<div class="${d.td?'td':''}"><span class="wv">${d.mg||''}</span><b class="${d.mg>400?'over':''}" style="height:${(d.mg/mx*100).toFixed(0)}px" title="${d.mg} mg, ${d.n} drink${d.n===1?'':'s'}"></b><span>${d.l}</span></div>`).join('');
   renderWater(today);renderFeelings(E);renderSettings();
-  renderBingo();renderMood(tot);renderReport();renderBadges();renderSupplies();renderWeek();
+  renderBingo();renderMood(tot);try{renderHMood()}catch(e){}renderReport();renderBadges();renderSupplies();renderWeek();
 }
 function diaryKeys(){const K=new Set(Object.keys(S.docs).filter(k=>/^diary-\d{4}-\d{2}$/.test(k)));try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&/^cm-diary-\d{4}-\d{2}$/.test(k))K.add(k.slice(3))}}catch(e){}return [...K].sort()}
 function entriesFor(k){return ((S.docs[k]||LS.get(k)||{}).e)||[]}
 function allEntries(){return diaryKeys().flatMap(entriesFor)}
+
+/* ---------- bingo hall of fame (worked out from the diary, so past months count too) ---------- */
+function bingoMonth(k){const E=entriesFor(k).slice().sort((a,b)=>a.ts-b.ts),got=new Set(),res=[];
+  for(const[t,lab]of[['h','Hot'],['c','Cold']]){const L=D.filter(x=>x.t===t);if(!L.length)continue;const rows=[];for(let i=0;i<L.length;i+=4)if(L.length-i>=4)rows.push(L.slice(i,i+4).map(x=>x.id));
+    const ids=new Set(L.map(x=>x.id)),seen=new Set();let line=null,house=null;
+    for(const e of E){if(!ids.has(e.id))continue;seen.add(e.id);if(!line&&rows.some(r=>r.every(i=>seen.has(i))))line=e.ts;if(!house&&seen.size===ids.size){house=e.ts;break}}
+    const lines=rows.filter(r=>r.every(i=>seen.has(i))).length;if(line)res.push({lab,line,house,lines,got:seen.size,of:ids.size})}
+  return res}
+function renderHof(){const el=document.getElementById('hof');if(!el)return;
+  const fd=ts=>new Date(ts).toLocaleDateString('en-IE',{day:'numeric',month:'short'});
+  const rows=diaryKeys().map(k=>({k,r:bingoMonth(k)})).filter(m=>m.r.length).reverse();
+  const houses=rows.reduce((a,m)=>a+m.r.filter(c=>c.house).length,0),lines=rows.reduce((a,m)=>a+m.r.reduce((b,c)=>b+c.lines,0),0);
+  if(!rows.length){el.innerHTML=`<h3 style="margin:0 0 6px">🏆 Hall of fame</h3><p class="tag" style="margin:0">Your first bingo line goes here. Finish a row of 4 on this month's card to get on the wall.</p>`;return}
+  el.innerHTML=`<h3 style="margin:0 0 4px">🏆 Hall of fame</h3><p class="tag" style="margin:0 0 10px">${houses?`${houses} full house${houses>1?'s':''}, `:''}${lines} line${lines===1?'':'s'} across ${rows.length} month${rows.length>1?'s':''}.</p>`+
+   rows.map(m=>{const[y,mo]=m.k.slice(6).split('-');return `<div class="hofm"><b>${MN[+mo-1]} ${y}</b>${m.r.map(c=>`<div class="hofr"><span>${c.house?'🏆':'⭐'} ${c.lab} card</span><small>${c.house?`Full house on ${fd(c.house)}`:`${c.lines} line${c.lines>1?'s':''}, first on ${fd(c.line)} · ${c.got} of ${c.of} drinks`}</small></div>`).join('')}</div>`}).join('')}
 function renderBingo(){
   const all=LS.get('bingoMode')==='all';document.querySelectorAll('[data-bm]').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.bm==='all')===all));
   const E=all?allEntries():((S.docs[thisM()]?.e)||[]),cnt={};for(const e of E)cnt[e.id]=(cnt[e.id]||0)+1;
@@ -1374,19 +1438,33 @@ function renderBingo(){
     const msg=all?(got===L.length?`Tried them all! ${L.reduce((a,x)=>a+(cnt[x.id]||0),0)} drinks`:`Tried ${got} of ${L.length}`):got===L.length?'Full house! Mandula approves':lines?`${lines} line${lines>1?'s':''}!`:`${got} of ${L.length}`;
     out+=`<div class="bh"><h3>${lab}</h3><span>${msg}</span></div><div class="bingo">${rows.map(r=>{const full=r.length===4&&r.every(x=>cnt[x.id]);return r.map(x=>`<button class="cell${cnt[x.id]?' on':''}${full?' line':''}" data-id="${x.id}" aria-label="${esc(x.n)}${cnt[x.id]?', had '+cnt[x.id]+' times':''}">${cnt[x.id]>(all?0:1)?`<span class="n">×${cnt[x.id]}</span>`:''}${esc(x.n)}</button>`).join('')}).join('')}</div>`;
   }
-  document.getElementById('bcards').innerHTML=out;
+  document.getElementById('bcards').innerHTML=out;try{renderHof()}catch(e){}
 }
 
 /* ---------- Mandula mood, badges, report, supplies, care, night ---------- */
 const HT="#8a6f57",HTD="#3f2e22",HW="#fdfaf5",HEY="#b9d27a",HOL="#2a1d14";
 function hagiHead(mode){
-  const eyes=mode==='sleep'?`<path d="M-20 -1 Q-13 5 -6 -1 M20 -1 Q13 5 6 -1" stroke="${HOL}" stroke-width="2.6" fill="none" stroke-linecap="round"/>`
+  const eyes=mode==='happy'?`<path d="M-20 0 Q-13 -9 -6 0 M20 0 Q13 -9 6 0" stroke="${HOL}" stroke-width="2.8" fill="none" stroke-linecap="round"/><ellipse cx="-24" cy="9" rx="6" ry="3" fill="#f2a7ad" opacity=".6"/><ellipse cx="24" cy="9" rx="6" ry="3" fill="#f2a7ad" opacity=".6"/>`:mode==='sleep'?`<path d="M-20 -1 Q-13 5 -6 -1 M20 -1 Q13 5 6 -1" stroke="${HOL}" stroke-width="2.6" fill="none" stroke-linecap="round"/>`
    :mode==='open'?`<ellipse cx="-13" cy="-2" rx="7.5" ry="8.5" fill="${HEY}" stroke="${HOL}" stroke-width="2"/><ellipse cx="13" cy="-2" rx="7.5" ry="8.5" fill="${HEY}" stroke="${HOL}" stroke-width="2"/><ellipse cx="-13" cy="-1.5" rx="2.6" ry="6.5" fill="${HOL}"/><ellipse cx="13" cy="-1.5" rx="2.6" ry="6.5" fill="${HOL}"/><circle cx="-11" cy="-5" r="1.8" fill="#fff"/><circle cx="15" cy="-5" r="1.8" fill="#fff"/>`
    :`<ellipse cx="-13" cy="-3" rx="9" ry="10" fill="${HEY}" stroke="${HOL}" stroke-width="2"/><ellipse cx="13" cy="-3" rx="9" ry="10" fill="${HEY}" stroke="${HOL}" stroke-width="2"/><circle cx="-13" cy="-2" r="${mode==='wide'?5.5:7}" fill="${HOL}"/><circle cx="13" cy="-2" r="${mode==='wide'?5.5:7}" fill="${HOL}"/><circle cx="-10.5" cy="-5.5" r="2" fill="#fff"/><circle cx="15.5" cy="-5.5" r="2" fill="#fff"/>`;
   const spikes=mode==='zoom'?`<path d="M-38 -10 l-10 -4 l6 -6 l-9 -6 l9 -2 l-4 -10 l10 4 l2 -10 l7 8 l6 -10 l4 10 l8 -8 l2 10 l8 -6 l-1 10 l10 -2 l-6 8 l10 4 l-8 6 l10 6" fill="${HT}" stroke="${HTD}" stroke-width="1.5" stroke-linejoin="round"/>`:'';
   const mouth=mode==='zoom'?`<ellipse cx="0" cy="22" rx="4" ry="3.2" fill="#7a3a3a"/>`:`<path d="M0 15 v4 M0 19 c-2 3 -6 3 -8 1 M0 19 c2 3 6 3 8 1" stroke="#b98a86" stroke-width="1.6" fill="none" stroke-linecap="round"/>`;
   return `<svg viewBox="-52 -56 104 104" aria-hidden="true">${spikes}<path d="M-30 -14 L-31 -47 L-8 -30Z M30 -14 L31 -47 L8 -30Z" fill="${HT}" stroke="${HTD}" stroke-width="1.5" stroke-linejoin="round"/><path d="M-26 -18 L-27 -40 L-12 -29Z M26 -18 L27 -40 L12 -29Z" fill="#ecb79c"/><path d="M0 -34 C22 -34 38 -22 38 -2 C38 4 42 8 40 12 C44 16 38 20 36 22 C30 32 16 36 0 36 C-16 36 -30 32 -36 22 C-38 20 -44 16 -40 12 C-42 8 -38 4 -38 -2 C-38 -22 -22 -34 0 -34Z" fill="${HT}" stroke="${HTD}" stroke-width="1.5"/><path d="M-6 -33 l1 10 M0 -34 v12 M6 -33 l-1 10 M-14 -31 l3 8 M14 -31 l-3 8 M-37 0 h8 M37 0 h-8" stroke="${HTD}" stroke-width="2.6" stroke-linecap="round"/><path d="M0 -20 C-3 -12 -8 -6 -14 0 C-24 8 -34 14 -36 22 C-30 32 -16 36 0 36 C16 36 30 32 36 22 C34 14 24 8 14 0 C8 -6 3 -12 0 -20Z" fill="${HW}"/>${eyes}<path d="M-5 9 h10 l-5 6z" fill="#f2a7ad"/><circle cx="-2.2" cy="10.6" r="1" fill="#5a3a2a"/>${mouth}<path d="M-12 14 L-46 8 M-12 17 L-45 19 M12 14 L46 8 M12 17 L45 19" stroke="#fff" stroke-width="1.1"/></svg>`;
 }
+
+/* ---------- Mandula's mood on the menu page: time of day + what you've had today ---------- */
+const catName=()=>{try{return NAMES().cat||'Mandula'}catch(e){return 'Mandula'}};
+function moodNow(){const d=new Date(),h=d.getHours()+d.getMinutes()/60,td=ymd(d),T=entries().filter(e=>ymd(new Date(e.ts))===td),n=T.length,mg=T.reduce((s,e)=>s+(+e.mg||0),0),cat=catName();
+  if(mg>=400)return['zoom',`${cat} has the zoomies!`,`${mg} mg today. Water or a Hot Milk next.`];
+  if(h>=22||h<5)return['sleep',`${cat} is curled up for the night`,n?`${n} drink${n>1?'s':''} today. Sweet dreams.`:'Nothing logged today. Night night.'];
+  if(!n&&h<11)return['sleep',`${cat} is still half asleep`,'No coffee yet. He\'s waiting by the machine.'];
+  if(!n)return['sleep',`${cat} is sulking by the machine`,`It's ${h<17?'past 11':'evening'} and no drinks logged yet today.`];
+  if(n>=3)return['happy',`${cat} is purring`,`${n} drinks today${mg?`, ${mg} mg`:''}. He's a happy cat.`];
+  if(mg>=250)return['wide',`${cat} is wide awake`,`${mg} mg so far. Maybe a decaf next.`];
+  return['open',`${cat} is content`,`${n} drink${n>1?'s':''} so far today.`]}
+function renderHMood(){const el=document.getElementById('hmood');if(!el)return;try{const m=moodNow();el.dataset.m=m[0];el.innerHTML=`${hagiHead(m[0])}<span><b>${esc(m[1])}</b><small>${esc(m[2])}</small></span>`}catch(e){el.hidden=true}}
+document.getElementById('hmood').onclick=()=>{const t=document.querySelector('.tabs a[href="#diary"]');if(t)t.click();else location.hash='#diary'};
+setInterval(renderHMood,5*60e3);document.addEventListener('visibilitychange',()=>{if(!document.hidden)renderHMood()});
 function renderMood(tot){
   const m=tot===0?['sleep','Mandula is snoozing','No caffeine yet today.']:tot<200?['open','Mandula is content','A nice steady amount so far.']:tot<400?['wide','Mandula is wide awake','Getting up there. Maybe decaf or tea next?']:['zoom','Mandula has the zoomies!','Over 400 mg. Time for water or Hot Milk.'];
   document.getElementById('mood').innerHTML=`${hagiHead(m[0])}<div><b>${m[1]}</b><span>${m[2]}</span></div>`;
@@ -1447,10 +1525,34 @@ function renderSupplies(){
   document.getElementById('msize').onchange=e=>{S.docs.milk={...(S.docs.milk||{}),size:+e.target.value};save('milk');renderSupplies()};
   document.getElementById('newbean').onclick=()=>{S.docs.beans={opened:Date.now(),size:+document.getElementById('bsize').value};save('beans');renderSupplies();toast('New bag logged')};
   document.getElementById('bsize').onchange=e=>{S.docs.beans={...(S.docs.beans||{}),size:+e.target.value};save('beans');renderSupplies()};
-  renderCare();
+  renderCare();try{renderGrind()}catch(e){}
 }
 const CARE=[['carafe','Clean the milk carafe',1,'after milk drinks'],['grounds','Empty grounds and drip tray',2,''],['brew','Rinse the brew unit',7,''],['filter','Change the water filter',60,'or when the machine asks'],['descale','Descale the machine',90,'or when the machine asks']];
 function careState(){const c=S.docs.care||{},now=Date.now();return CARE.map(([id,n,every,note])=>{const last=c[id],days=last?Math.floor((now-last)/864e5):null,due=last?days>=every:true;return{id,n,every,note,last,days,due}})}
+
+/* ---------- grind settings ---------- */
+const GRIND_FIX={fast:['finer','toward 1','Comes out fast, watery or pale, with thin crema'],slow:['coarser','toward 7','Comes out slowly or in drips, tastes bitter, very dark crema'],stuck:['coarser','toward 7','Machine says it is unable to complete the drink'],sour:['finer','toward 1','Tastes sour or thin']};
+const GROAST=[['light','Light roast','Light beans are harder, so they usually need a finer grind. Try one or two clicks finer than you use now.'],['medium','Medium roast','A middle setting usually suits medium beans. Change it only if the coffee runs too fast or too slow.'],['dark','Dark roast','Dark, oily beans usually need a slightly coarser grind. Try one click coarser than you use now.']];
+const GD=()=>S.docs.grind||{};
+function grindLine(){const g=GD();return g.set?`Grind dial on ${esc(g.set)}${g.beans?` for ${esc(g.beans)}`:''}`:''}
+function renderGrind(){const el=document.getElementById('grindbox');if(!el)return;const M=MC(),g=GD(),el2=M.all;
+  const fd=ts=>new Date(ts).toLocaleDateString('en-IE',{day:'numeric',month:'short',year:'numeric'});
+  el.innerHTML=`<h3 style="margin:0 0 6px">⚙️ Grind settings</h3>
+  <p class="tag" style="margin:0 0 8px">The grind dial is inside the bean container. <b>1 is finest, 7 is coarsest.</b>${el2?' The Eletta Explore has 13 positions on the dial, with half-steps between the numbers.':''}</p>
+  <ul class="gtips"><li><b>Only turn it while the grinder is running</b>, at the start of making a coffee. Turning it when the machine is idle can damage the grinder.</li><li>Move it <b>one click at a time</b>, then make 2 or 3 coffees before judging. The old grounds need to clear first.</li><li>The grind changes coffee only. Milk and foam are not affected.</li>${el2?'<li>On the Eletta Explore, Settings → <i>Adjust grinder</i> has a built-in tutorial. Bean Adapt in the De\'Longhi Coffee Link app can suggest a setting for your beans, but you still turn the dial yourself.</li>':''}</ul>
+  <h4 style="margin:12px 0 6px">How did your coffee come out?</h4><div class="gfix">${Object.entries(GRIND_FIX).map(([k,v])=>`<button class="chip" data-gfix="${k}">${esc(v[2])}</button>`).join('')}</div><p class="tag" id="gans" style="margin:8px 0 0"></p>
+  <h4 style="margin:12px 0 6px">New beans?</h4><div class="themes" id="groast">${GROAST.map(r=>`<button class="chip" data-groast="${r[0]}">${r[1]}</button>`).join('')}</div><p class="tag" id="gransw" style="margin:8px 0 0"></p>
+  <h4 style="margin:14px 0 6px">My setting</h4>
+  <div class="mgrid"><div><label for="gset">Dial position</label><select id="gset"><option value="">Not set</option>${['1','1½','2','2½','3','3½','4','4½','5','5½','6','6½','7'].map(v=>`<option${g.set===v?' selected':''}>${v}</option>`).join('')}</select></div>
+  <div><label for="gbeans">Beans</label><input id="gbeans" maxlength="40" autocomplete="off" placeholder="e.g. Lavazza Crema e Aroma" value="${esc(g.beans||'')}"></div></div>
+  <div class="btns" style="margin-top:8px"><button class="chip" id="gsave">💾 Save my setting</button></div>
+  ${(g.hist||[]).length?`<h4 style="margin:12px 0 4px">History</h4>${g.hist.slice(0,8).map(h=>`<div class="hofr"><span>Dial ${esc(h.set)}${h.beans?` · ${esc(h.beans)}`:''}</span><small>${fd(h.ts)}</small></div>`).join('')}`:''}
+  <p class="tag" style="margin:10px 0 0">These are rules of thumb. Every bean is different, so taste and adjust.</p>`;
+  document.getElementById('gsave').onclick=()=>{const set=document.getElementById('gset').value,beans=document.getElementById('gbeans').value.trim().slice(0,40);if(!set){toast('Pick the dial position first');return}
+    const h=GD().hist||[];const same=h[0]&&h[0].set===set&&h[0].beans===beans;S.docs.grind={set,beans,hist:same?h:[{set,beans,ts:Date.now()},...h].slice(0,30)};save('grind');renderGrind();toast('Grind setting saved')}}
+document.addEventListener('click',e=>{const f=e.target.closest('[data-gfix]');if(f){const v=GRIND_FIX[f.dataset.gfix],g=GD();
+    document.getElementById('gans').innerHTML=`Turn the dial <b>one click ${v[0]}</b> (${v[1]})${g.set?`, from ${esc(g.set)}`:''}, while the grinder is running. Then make 2 or 3 coffees before changing it again.${f.dataset.gfix==='stuck'?' If it still won\'t make the drink, go one more click coarser.':''}`;return}
+  const r=e.target.closest('[data-groast]');if(r){document.querySelectorAll('[data-groast]').forEach(b=>b.setAttribute('aria-pressed',b===r));document.getElementById('gransw').textContent=GROAST.find(x=>x[0]===r.dataset.groast)[2]}});
 function renderCare(){
   const st=careState();
   document.getElementById('care').innerHTML=st.map(t=>`<div class="task${t.due&&t.last?' due':''}"><span>${esc(t.n)}<small>${t.last?(t.due?`Due: last done ${t.days} day${t.days===1?'':'s'} ago`:`Done ${t.days===0?'today':t.days+' day'+(t.days===1?'':'s')+' ago'} · every ${t.every} day${t.every>1?'s':''}`):`Every ${t.every} day${t.every>1?'s':''}${t.note?', '+t.note:''}. Tap Done to start tracking.`}</small></span><button class="chip" data-care="${t.id}">Done</button></div>`).join('');
@@ -1468,7 +1570,19 @@ setInterval(applyTheme,5*60*1000);
 
 
 /* ---------- prices ---------- */
-const LOCS={dublin:['Dublin',  'EUR',4.40],ireland:['Elsewhere in Ireland','EUR',4.00],london:['London','GBP',4.52],uk:['Elsewhere in the UK','GBP',3.97],world:['Global average (USD)','USD',4.03],custom:['Somewhere else…',null,null]};
+const LOCS={dublin:['Dublin','EUR',4.4,26,1.2],cork:['Cork','EUR',4.1,26,1.2],galway:['Galway','EUR',4.1,26,1.2],limerick:['Limerick','EUR',3.9,26,1.2],waterford:['Waterford','EUR',3.8,26,1.2],kilkenny:['Kilkenny','EUR',3.9,26,1.2],drogheda:['Drogheda','EUR',3.8,26,1.2],dundalk:['Dundalk','EUR',3.8,26,1.2],sligo:['Sligo','EUR',3.8,26,1.2],athlone:['Athlone','EUR',3.8,26,1.2],wexford:['Wexford','EUR',3.8,26,1.2],killarney:['Killarney','EUR',4.0,26,1.2],tralee:['Tralee','EUR',3.8,26,1.2],letterkenny:['Letterkenny','EUR',3.7,26,1.2],navan:['Navan','EUR',3.8,26,1.2],bray:['Bray','EUR',4.1,26,1.2],dunlaoghaire:['Dún Laoghaire','EUR',4.4,26,1.2],swords:['Swords','EUR',4.1,26,1.2],ennis:['Ennis','EUR',3.8,26,1.2],carlow:['Carlow','EUR',3.7,26,1.2],portlaoise:['Portlaoise','EUR',3.7,26,1.2],mullingar:['Mullingar','EUR',3.7,26,1.2],castlebar:['Castlebar','EUR',3.7,26,1.2],westport:['Westport','EUR',3.9,26,1.2],monaghan:['Monaghan','EUR',3.6,26,1.2],cavan:['Cavan','EUR',3.6,26,1.2],naas:['Naas','EUR',3.9,26,1.2],maynooth:['Maynooth','EUR',3.9,26,1.2],ireland:['Elsewhere in Ireland','EUR',4.0,26,1.2],belfast:['Belfast','GBP',3.6,20,0.80],enniskillen:['Enniskillen','GBP',3.4,20,0.80],derry:['Derry','GBP',3.4,20,0.80],newry:['Newry','GBP',3.4,20,0.80],omagh:['Omagh','GBP',3.3,20,0.80],armagh:['Armagh','GBP',3.4,20,0.80],lisburn:['Lisburn','GBP',3.4,20,0.80],bangor:['Bangor','GBP',3.5,20,0.80],ni:['Elsewhere in Northern Ireland','GBP',3.4,20,0.80],london:['London','GBP',4.52,20,0.75],manchester:['Manchester','GBP',3.9,20,0.75],birmingham:['Birmingham','GBP',3.8,20,0.75],liverpool:['Liverpool','GBP',3.7,20,0.75],leeds:['Leeds','GBP',3.8,20,0.75],glasgow:['Glasgow','GBP',3.7,20,0.75],edinburgh:['Edinburgh','GBP',4.0,20,0.75],cardiff:['Cardiff','GBP',3.7,20,0.75],bristol:['Bristol','GBP',3.9,20,0.75],newcastle:['Newcastle','GBP',3.6,20,0.75],brighton:['Brighton','GBP',4.0,20,0.75],uk:['Elsewhere in the UK','GBP',3.97,20,0.75],paris:['Paris','EUR',4.80,30,1.20],rome:['Rome','EUR',1.80,20,1.40],milan:['Milan','EUR',2.00,22,1.50],madrid:['Madrid','EUR',3.00,22,1.00],barcelona:['Barcelona','EUR',3.20,22,1.00],ibiza:['Ibiza','EUR',3.50,24,1.10],lisbon:['Lisbon','EUR',2.20,20,0.90],porto:['Porto','EUR',2.00,20,0.90],berlin:['Berlin','EUR',3.90,22,1.10],munich:['Munich','EUR',4.10,22,1.10],amsterdam:['Amsterdam','EUR',4.30,24,1.20],brussels:['Brussels','EUR',3.90,24,1.10],vienna:['Vienna','EUR',4.30,25,1.30],athens:['Athens','EUR',3.80,24,1.50],zurich:['Zurich','CHF',5.80,40,1.70],newyork:['New York','USD',5.75,28,1.30],world:['Global average (USD)','USD',4.03,25,1.10],custom:['Somewhere else…',null,null]};
+const LALIAS={londonderry:'derry','dun laoghaire':'dunlaoghaire','new york city':'newyork',nyc:'newyork',roma:'rome',milano:'milan',lisboa:'lisbon',munchen:'munich','muenchen':'munich',wien:'vienna',bruxelles:'brussels',zurich:'zurich','northern ireland':'ni',ireland:'ireland','republic of ireland':'ireland',uk:'uk','united kingdom':'uk',england:'uk',scotland:'uk',wales:'uk'};
+const ROI_CO='carlow cavan clare cork donegal dublin galway kerry kildare kilkenny laois leitrim limerick longford louth mayo meath monaghan offaly roscommon sligo tipperary waterford westmeath wexford wicklow'.split(' '),NI_CO='antrim armagh down fermanagh derry londonderry tyrone'.split(' ');
+const ROI_TOWN={clare:'ennis',donegal:'letterkenny',kerry:'tralee',kildare:'naas',laois:'portlaoise',louth:'dundalk',mayo:'castlebar',meath:'navan',westmeath:'mullingar',wicklow:'bray',fermanagh:'enniskillen',tyrone:'omagh',antrim:'belfast',down:'newry',londonderry:'derry'};
+function findLoc(q){const n=String(q).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[.']/g,'').replace(/\s+/g,' ').trim();if(!n)return null;
+  const key=x=>x.replace(/[^a-z]/g,'');
+  for(const[k,v]of Object.entries(LOCS))if(k!=='custom'&&(key(v[0].toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,''))===key(n)||k===key(n)))return k;
+  if(LALIAS[n])return LALIAS[n];
+  const parts=n.split(/,|\bin\b/).map(x=>x.replace(/\b(co|county|city|town)\b/g,'').trim()).filter(Boolean);
+  for(const p of parts){const k=key(p);if(LOCS[k]&&k!=='custom')return k;if(LALIAS[p])return LALIAS[p];
+    if(ROI_TOWN[p])return ROI_TOWN[p];if(ROI_CO.includes(p))return LOCS[p]?p:'ireland';if(NI_CO.includes(p))return 'ni'}
+  if(/\b(ireland|eire|roi)\b/.test(n)&&!/northern/.test(n))return 'ireland';if(/northern ireland|\bni\b/.test(n))return 'ni';
+  if(/\b(uk|england|scotland|wales|britain)\b/.test(n))return 'uk';return null}
 const PM={h:{'Espresso':.65,'Espresso SOUL':.7,'2x Espresso':1.3,'Doppio+':.85,'Americano':.85,'Coffee':.8,'Filter Style':.85,'Coffee Pot':.8,'Espresso Macchiato':.75,'Cortado':.9,'Cappuccino':1,'Cappuccino+':1.1,'Cappuccino Mix':1,'Flat White':1.05,'Latte Macchiato':1.1,'Caffelatte':1.05,'Hot Milk':.7,'Tea':.7,'Hot Water':0,'Hot Chocolate':.95,'Mocha':1.15,'Espresso Lungo':.7,'Long':.85,'Long Black':.9,'Verlängerter':.75,'Café au Lait':.95,'Café con Leche':.9,'Galão':1},
  g:{'Americano To Go':.95,'Flat White To Go':1.15,'Caffelatte To Go':1.2,'Cappuccino Mix To Go':1.15,'Cappuccino To Go':1.15,'Latte Macchiato To Go':1.25,'Hot Milk To Go':.8,'Hot Chocolate To Go':1.05,'Mug To Go':1},
  c:{'Espresso':.75,'Coffee':.95,'Americano':.95,'Cappuccino':1.15,'Cappuccino Mix':1.15,'Flat White':1.15,'Latte Macchiato':1.2,'Caffelatte':1.2,'Cold Brew':1.1,'Cold Brew Cappuccino':1.25,'Cold Brew Latte':1.25,'Cold Brew to Mix':1.1,'Cold Brew Pot':1.1,'Cold Milk':.6,'Cold Foamed Milk':.6,'Cold Brew To Go':1.2,'Latte Macchiato To Go':1.3,'Cappuccino To Go':1.25,'Caffelatte To Go':1.3,'Coffee To Go':1.05,'Flat White To Go':1.25,'Cold Brew Cappuccino To Go':1.35,'Americano To Go':1.05,'Cold Brew Latte To Go':1.35,'Cappuccino Mix To Go':1.25,'Cold Milk To Go':.7}};
@@ -1484,7 +1598,7 @@ function renderMoney(){
   document.getElementById('mlist').innerHTML=Object.entries(LOCS).filter(([k])=>k!=='custom').map(([,v])=>`<option value="${v[0]}">`).join('');
   document.getElementById('mcur').value=m.cur;document.getElementById('mcap').value=m.cap;document.getElementById('mbean').value=m.bean;document.getElementById('mmilk').value=m.milk;
   const src=m.loc==='custom'?(m.est?'estimated by Claude':'your own prices'):'typical average';
-  document.getElementById('mwhere').textContent=`Showing prices for ${locName()} (${src}).${STANDALONE_M?' In this downloaded copy, type the prices below for other places.':''}`;
+  document.getElementById('mwhere').textContent=`Showing prices for ${locName()} (${src}).${STANDALONE_M&&m.loc==='custom'?' Type your own prices below.':''}`;
   const ex=D.find(d=>d.n==='Cappuccino'&&d.t==='h');
   document.getElementById('mnote').textContent=`A cappuccino here costs about ${money(homeOf(ex))} to make, against ${money(cafeOf(ex))} in a café in ${locName()}.`;
 }
@@ -1493,9 +1607,9 @@ let mt;function setMoney(patch){S.docs.money={...M(),...patch};clearTimeout(mt);
 function renderAllMoney(){renderMoney();render();renderDiary();if(pool.length)show(slotNow(),new Date().getHours())}
 document.getElementById('mform').addEventListener('submit',async e=>{
   e.preventDefault();const q=document.getElementById('mq').value.trim().slice(0,60);if(!q)return;
-  const hit=Object.entries(LOCS).find(([k,v])=>k!=='custom'&&(v[0].toLowerCase()===q.toLowerCase()||k===q.toLowerCase()));
-  if(hit){setMoney({loc:hit[0],cur:hit[1][1],cap:hit[1][2],city:'',est:false});document.getElementById('mq').value='';toast(`Prices set for ${hit[1][0]}`);return}
-  if(!sample){setMoney({loc:'custom',city:q,est:false});document.getElementById('mq').value='';toast('Now type the café cappuccino price below');document.getElementById('mcap').focus();return}
+  const hk=findLoc(q),hv=hk&&LOCS[hk];
+  if(hv){setMoney({loc:hk,cur:hv[1],cap:hv[2],...(hv[3]?{bean:hv[3]}:{}),...(hv[4]?{milk:hv[4]}:{}),city:'',est:false});document.getElementById('mq').value='';toast(`Prices set for ${hv[0]}`);return}
+  if(!sample){setMoney({loc:'custom',city:q,est:false});document.getElementById('mq').value='';toast(`${q} isn't in the built-in list. Type the café cappuccino price below`);document.getElementById('mcap').focus();return}
   const b=document.getElementById('mest');b.disabled=true;b.textContent='Finding prices…';
   try{const r=await sample.json(`Typical prices in ${q} (a town or city; if it is ambiguous pick the best-known one). Reply with JSON only: {"place":"<clean place name, e.g. Galway, Ireland>","currency":"<ISO 4217 code>","cappuccino":<typical regular café cappuccino price, number>,"beans_per_kg":<typical supermarket whole coffee beans per kg, number>,"milk_per_litre":<typical supermarket fresh milk per litre, number>}. Use the local currency. If it is not a real place, reply {"place":null}.`,{modelTier:'quick'});
     const cur=String(r?.currency||'').toUpperCase().slice(0,3),cap=+r?.cappuccino,bean=+r?.beans_per_kg,milk=+r?.milk_per_litre,place=String(r?.place||'').slice(0,60);
@@ -1528,7 +1642,7 @@ document.getElementById('savr').onclick=()=>{
 };
 document.getElementById('ents').addEventListener('click',e=>{const b=e.target.closest('[data-un]');if(b)unlog(b.dataset.un)});
 async function boot(){
-  const keys=[thisM(),prevM(),'recipes','badges','milk','beans','care','prefs','money','game','amts','water'];
+  const keys=[thisM(),prevM(),'recipes','badges','milk','beans','care','prefs','money','game','amts','water','grind'];
   for(const k of keys)S.docs[k]=LS.get(k);
   fixIds();applyMachine();applyAmts();renderDiary();renderSaved();applyTheme();renderMoney();window.__gameBest&&__gameBest();applyNames();maybeTour();
   try{
